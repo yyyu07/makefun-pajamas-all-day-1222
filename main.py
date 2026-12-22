@@ -1,4 +1,8 @@
-"""The funniest one-line excuse for wearing pajamas all day."""
+"""The funniest one-line excuse for wearing pajamas all day.
+
+The joke: the waistband is not clothing, it is structural support
+for a third helping of pasta that jeans could never accommodate.
+"""
 
 import os
 
@@ -9,6 +13,7 @@ LINE = (
 
 
 def main() -> None:
+    assert 1 <= len(LINE) <= 200 and "\n" not in LINE
     print(LINE)
     try:
         os.makedirs("/output", exist_ok=True)
